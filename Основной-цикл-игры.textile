@@ -26,10 +26,10 @@ pygame запоминает каждое действие игрока и зап
 
 * Нажатие стрелки
 
-Обращается к модулю player и вызывает функцию move
+Обращается к модулю "Player":https://github.com/Sha-a-ake/No-space-for-peace/wiki/%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-Player и вызывает функцию move
 * Нажатие пробела или левого ctrl
 
-Обращается к модулю player и вызывает функцию Attack или Shoot
+Обращается к модулю "Player":https://github.com/Sha-a-ake/No-space-for-peace/wiki/%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-Player и вызывает функцию Attack или Shoot
 * Нажатие Esc
 
 Вызывает меню

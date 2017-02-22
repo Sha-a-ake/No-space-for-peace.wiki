@@ -47,13 +47,13 @@ _if C.Move == True:_
 **Отрисовка изображения на экран**
 _DISPLAY.fill(BLACK)_
 Заполняет весь экран чёрным цветом
-Draw.Map — отрисовывает тайлы карты
-Draw.WalkMap — отладочная команда отрисовывающая проходимость. Красные тайлы являются стенами, оранжевые разрушаемыми препядствиями и зелёные проходимыми.
-Draw.Model(C.Humie,C.HumieX,C.HumieY) отрисовывает модель главного героя по заданным координатам
+"Draw.Map":https://github.com/Sha-a-ake/No-space-for-peace/wiki/%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-Draw.Map — отрисовывает тайлы карты
+"Draw.WalkMap":https://github.com/Sha-a-ake/No-space-for-peace/wiki/%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-Draw.WalkMap — отладочная команда отрисовывающая проходимость. Красные тайлы являются стенами, оранжевые разрушаемыми препядствиями и зелёные проходимыми.
+"Draw.Model":https://github.com/Sha-a-ake/No-space-for-peace/wiki/%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-Draw.Model(C.Humie,C.HumieX,C.HumieY) отрисовывает модель главного героя по заданным координатам
 
 Два последующих цикла проходят через массивы врагов и объектов и вызывают функции отрисовки самих себя
 
-Draw.Msgbox отрисовывает окно сообщений
+"Draw.MsgBox":https://github.com/Sha-a-ake/No-space-for-peace/wiki/%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-Draw.Msgbox отрисовывает окно сообщений
 
 
 ***
